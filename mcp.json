@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "s4_hana_mcp_server": {
+      "command": "python",
+      "args": [
+        "${workspaceFolder}/code/server.py"
+      ],
+      "env": {
+        "S4_BASE_URL": "https://my-s4-system.example.com",
+        "S4_CLIENT": "100",
+        "S4_USER": "your_username",
+        "S4_PASSWORD": "your_password",
+        "S4_SYSTEMS": "DEV|https://dev-s4.example.com|100|DEV_USER|dev_pass,QA|https://qa-s4.example.com|200|QA_USER|qa_pass"
+      }
+    }
+  }
+}
